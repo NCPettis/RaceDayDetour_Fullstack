@@ -56,6 +56,7 @@ app.use(flash());
 //Setup Routes For Which The Server Is Listening
 // app.use("/", mainRoutes);
 // app.use("/post", postRoutes);
+require("./routes/routes")(app);
 
 app.get("/", (req, res) => {
 

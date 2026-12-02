@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/raceDay.css">
+    <title>Race Day Detour</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navOne">
+            <ul>
+                <li><a href="#">RACE DAY DETOUR</a></li>
+                <li><a href="#">Find</a> </li>
+                <li><a href="#">Home</a></li>
+                <li class="button"><a href="login.html">Log In</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <a href="/">Back to search<a>
+
+        <h1><%=race.name %></h1>
+        <p>Date: <%= race.date %></p>
+        <p>Location: <%= race.location%></p>
+        <% if (race.url) { %>
+            <p><a href="<%= race.url %>"> Race Page</a></p>
+        <% } %>
+
+        <h2> SEPTA detours </h2>
+        <% if (detours.length === 0) { %>
+            <p> No matching detours for this date</p>
+        <% } else { %>
+            <ul>
+                    <% detours.forEach((d) => { %>
+                    <li>
+                        <%= d.route_id %> : <%= d.reason %>
+                        at <%= d.start_location %>
+                    </li>
+                <% }) %>
+            </ul>
+        <% } %>
+
+        <a class="button" href=""> Add to Calendar</a>
+    </main>
+</body>
+</html>

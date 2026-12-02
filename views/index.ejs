@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/raceDay.css">
     <title>Race Day Detour</title>
 </head>
+
 <body>
-      <header>
+    <header>
         <nav class="navOne">
             <ul>
                 <li><a href="#">RACE DAY DETOUR</a></li>
@@ -20,25 +22,49 @@
     <section class="sectionOne">
         <section>
             <h1> Welcome to Race Day Detour</h1>
-            <p> Your guide to events in your city that cause street closures and transit detours! Search an event, by date, and add the heads up to your calandar!</p>
+            <p> Your guide to events in your city that cause street closures and transit detours! Search an event, by
+                date, and add the heads up to your calandar!</p>
         </section>
-    
+
     </section>
     <main>
-        <div><form action="" method="GET" class="search"> 
+        <div>
+            <form action="/findrace" method="GET" class="search">
                 <label for="search">Input zipcode</label>
                 <input type="text" name="search" id="search" required />
                 <input class="submitButton" type="submit" value="Submit" />
+            </form>
         </div>
         <div id="table-wrap">
-    <table> 
-        <tr>
-            <th scope="col">Name</th>
-            <th scope="col">Location</th>
-            <th scope="col">Weather</th>
-        </tr>
-    </table>
-</div>
+            <table>
+                <tr>
+                    <th scope="col">Name</th>
+                    <th scope="col">Date</th>
+                    <th scope="col">Address</th>
+                </tr>
+
+                <% if (races.length === 0) { %>
+                    <tr><td colspan="3"> Search zip code to see upcoming races.</td></tr>
+                <% } else { %>
+                    <% races.forEach(({race}) => { 
+                        const query = new URLSearchParams({
+                            name: race.name, 
+                            date: race.next_date,
+                            street: race.address.street,
+                            location: `${race.address.street}, ${race.address.city}, ${race.address.state}`,
+                            url: race.url,
+                        }).toString();
+                    %>
+                        <tr>
+                            <td><a href = "<%= race.external_race_url %>" target="_blank"><%= race.name %></a></td>
+                            <td><%= race.next_date %></td>
+                            <td><%= race.address.street %>, <%= race.address.city %>, <%= race.address.state %> <%= race.address.zipcode %></td>
+                            <td><a class = "button" href="/route?<%= query %>" target="_blank">Get Route</a></td>
+                        </tr>
+                    <% }) %>
+                <% } %>
+            </table>
+        </div>
 
         <img src="mapPlaceholder.png" alt="Img of Map example">
 
@@ -46,23 +72,24 @@
     <section class="sectionTwo">
         <h2> Sort Results</h2>
         <section>
-           <img src="resultsPlaceholder.png" alt="Img of results page">
-           <table>
-             <tr>
-            <th scope="col">Event Date</th>
-            <th scope="col">Event Name</th>
-            <th scope="col">Location</th>
-             </tr>
-           </table>
+            <img src="resultsPlaceholder.png" alt="Img of results page">
+            <table>
+                <tr>
+                    <th scope="col">Event Date</th>
+                    <th scope="col">Event Name</th>
+                    <th scope="col">Location</th>
+                </tr>
+            </table>
         </section>
-    
+
     </section>
     <footer>
         <div>
-        <span> Copyright © 2026 NCPettis Designs</span>
-        </div> 
-      
-     </footer>
+            <span> Copyright © 2026 NCPettis Designs</span>
+        </div>
+
+    </footer>
     <script src="raceDay.js" type="module"></script>
 </body>
+
 </html>

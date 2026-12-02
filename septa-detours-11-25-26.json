@@ -1,0 +1,1789 @@
+[
+  {
+    "route_id": "2",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving Day Parade Set-up Phase 2",
+        "start_location": "17th & Spring Garden Sts",
+        "end_location": "17th & JFK Blvd",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pn on 11/25/26 thru 2am on  11/26/26 SB via 17th St L  - Spring Garden St R - Broad St R - Arch St L  - 15th St R - Lombard St L - 17th St Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "16th St  & Locust St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 NB via 16th St R - Locust St, L  - Broad St  R - S Penn Sq,L  - JFK Blvd  R - Broad St, R - Vine St L - 13th St, L - Vine St, R -  16th St , Reg Rt   "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "17th & Spring Garden",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 SB via 17th L - Spring Garden R - Broad R - Arch L - 15th R - Lombard L - 17th Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "16th & Locust",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 NB via 16th R - Locust L - Broad R - S. Penn Sq R - Broad R - Vine L - 13th L - Vine,  R - 16th Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Pothole",
+        "start_location": "17th & Cecil B Moore",
+        "end_location": "17th btwn Master & Jefferson",
+        "start_date_time": "11/19/2026  10:00 AM",
+        "end_date_time": "12/1/2026  11:59 PM",
+        "current_message": " 24/7 Until 11:59pm 12/1/26 SB via 17th  L  - Cecil B Moore Ave R - Broad St R - Fairmount Ave R - Ridge Ave  L  - Francis St Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "4",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction ",
+        "start_location": "Broad St & Arch St ",
+        "end_location": "Broad St & Arch St ",
+        "start_date_time": "8/3/2026   6:49 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 Mon - Sun  until 12/31/26 discontinued  bus stop NB Broad St &  Arch St "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "",
+        "start_location": "9th & Loudon",
+        "end_location": "9th & Loudon ",
+        "start_date_time": "10/16/2026   6:04 PM",
+        "end_date_time": "1/1/2027  11:59 PM",
+        "current_message": " Until 01/01/27 Discontinue far side side  stop @ 9th & Loudon.  Accomodate near side  stop. "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Stadium Events ",
+        "start_location": "Broad & Moyamensing ",
+        "end_location": "Broad & Moyamensing ",
+        "start_date_time": "11/25/2026   5:45 PM",
+        "end_date_time": "11/25/2026  11:59 PM",
+        "current_message": " Until 11:59pm on 11/25/26 SB via Broad Street,  R-Moyamensing, L-Oregon  Ave, R-10th Street, R-Bigler  Street (slow operation), R- Broad Street.   Layover on Broad Street  Between Bigler Street and  Oregon Avenue."
+      }
+    ]
+  },
+  {
+    "route_id": "5",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Weight Restriction",
+        "start_location": "Frankford & Torresdale",
+        "end_location": "Frankford btw Hunting Park & Torresdale",
+        "start_date_time": "11/18/2026   6:55 AM",
+        "end_date_time": "12/26/2026   4:30 AM",
+        "current_message": " 24/7 until 12-26-26 SB via Frankford R- Torresdale L-  Castor R-  Frankford Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Weight Restriction ",
+        "start_location": "Frankford av & Wheatsheaf",
+        "end_location": "Frankford av & Hunting Prk to Torresdale",
+        "start_date_time": "4/27/2026   9:30 PM",
+        "end_date_time": "12/26/2026  11:59 PM",
+        "current_message": " 24/7 until 12-26-26 NB via Frankford Ave L -   Castor R  - Kensington R  - Torresdale L   -  Frankford Ave Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "6",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Transit Stop Removal ",
+        "start_location": "Ogontz and Roselyn",
+        "end_location": "",
+        "start_date_time": "11/20/2026   9:21 PM",
+        "end_date_time": "12/31/2027  11:59 PM",
+        "current_message": " Discontinued Transit Stop at Ogontz and Roselyn Until 12/31/2027"
+      }
+    ]
+  },
+  {
+    "route_id": "7",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving  Day Setup",
+        "start_location": "Pennsylvania & Fairmount ",
+        "end_location": "JFK Between  17th & 30th  Streets  ",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm - 2am 11/25/26  - 11/26/26 SB via Pennsylvania  L-Fairmount R--23rd L- Spring Garden R-Broad  R-Arch  L-15th  L-S. Penn  Sq, R-Broad R-Walnut L- 23rd Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Day Setup ",
+        "start_location": " 22nd  &  Chestnut",
+        "end_location": "JFK Between  17th & 30th  Streets  ",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm - 2am 11/25/26  - 11/26/26 NB  via 22nd R-Chestnut L-13th L-Vine R-16th L-Spring Garden R- Pennsylvania Reg  Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "22nd & Chestnut",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 NB via 22nd R - Chestnut L - 13th L - Vine R - 16th L - Spring Garden R - Pennsylvania Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Pennsylvania & Fairmount",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 SB via Pennsylvania L - Fairmount R - 23rd L - Spring Garden R - Broad,  R - Arch L - 15th,  L - S Penn Sq R - Broad,  R - Walnut L - 23rd Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "8",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Tabor Rd & 7th St ",
+        "end_location": "Tabor Rd Btwn 5th St & 11th St ",
+        "start_date_time": "9/23/2026  10:20 AM",
+        "end_date_time": "1/1/2027  11:00 PM",
+        "current_message": " 7am - 4pm until 1/1/27 EB via Tabor Rd  L  -  Wagner Ave   R - Olney Ave  R - 5th St  L  - Tabor Rd  Reg Rt "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Tabor Rd & 5th St ",
+        "end_location": "Tabor Rd Btwn 5th St & 11th St ",
+        "start_date_time": "9/23/2026  10:26 AM",
+        "end_date_time": "1/1/2027  11:00 PM",
+        "current_message": " 7am - 4pm until 1/1/27 WB via Tabor Rd  R - 5th St L  - Olney Ave L  - Wagner Ave  R - Tabor Rd Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "9",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction",
+        "start_location": "Schuylkill btw Walnut & Chestnut",
+        "end_location": "Schuylkill & JFK",
+        "start_date_time": "10/26/2026   8:10 AM",
+        "end_date_time": "12/31/2026   4:30 AM",
+        "current_message": " The NB Transit Stop at  Schuylkill and JFK and is  disontiuned until further  notice due to construction.  Please board passengers  on Schuylkill between  Walnut and Chestnut"
+      }
+    ]
+  },
+  {
+    "route_id": "12",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "32nd & Grays Ferry ",
+        "end_location": "",
+        "start_date_time": "9/8/2026  12:52 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 23:59 on 12/31/26  Discontinued transit stops  @ 32nd & Grays Ferry  Eastbound "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "32nd & Grays Ferry ",
+        "end_location": "",
+        "start_date_time": "9/8/2026  12:53 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 23:59 on 12/31/26  Discontinued transit stops  @ 32nd & Grays Ferry  Westbound "
+      }
+    ]
+  },
+  {
+    "route_id": "14",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Accident ",
+        "start_location": "Trackless trolley Yard & Penn",
+        "end_location": "Bustleton & Cheltenham ",
+        "start_date_time": "11/25/2026   9:46 PM",
+        "end_date_time": "11/26/2026  12:00 AM",
+        "current_message": " Until 12am on 11/26/26 NB via Trackless trolley  Yard R - Penn R  - Bustleton Reg Rt  "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Accident ",
+        "start_location": "Bustleton & Penn",
+        "end_location": "Bustleton & Cheltenham ",
+        "start_date_time": "11/25/2026   9:48 PM",
+        "end_date_time": "11/26/2026  12:00 AM",
+        "current_message": " Until 12am on 11/26/26 SB via Bustleton L  - Penn L  - Ridge R - into Bus Way  "
+      }
+    ]
+  },
+  {
+    "route_id": "16",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction",
+        "start_location": "Broad & Erie",
+        "end_location": "Broad & Erie",
+        "start_date_time": "8/5/2026   7:10 PM",
+        "end_date_time": "4/30/2027  11:59 PM",
+        "current_message": " NB Transit Stop at Broad  and Erie will be  discontinued until April 30,  2027. Please drop off near  side of Broad and Erie at  the Philadelphia Vision  Center."
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Construction ",
+        "start_location": "Broad St & Arch St ",
+        "end_location": "Broad St & Arch St ",
+        "start_date_time": "8/3/2026   6:49 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 Mon - Sun  until 12/31/26 discontinued  bus stop NB Broad St &  Arch St "
+      }
+    ]
+  },
+  {
+    "route_id": "17",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "5th St & Market ",
+        "end_location": "5th St & Market ",
+        "start_date_time": "9/16/2026   1:14 PM",
+        "end_date_time": "9/17/2027   4:30 AM",
+        "current_message": " 24/7 SB 5th St & Market St  Transit Stop discontinued  until 12/3126 "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "20th St  & Locust St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 NB via 20th St  R - Locust St, R - W  Rittenhouse Sq, L  S  Rittenhouse Sq, L - 18th St, R - Locust St, L  - Broad St,  R - S Penn Sq, R - Market  St,, Reg Rt "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "Market St & 13th St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 SB via Market St  R - 13th St  L  - Arch St  L  - 15th St  L  - S Penn Sq R - Broad St  R - Walnut St  Reg Rt "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Market & 13th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 SB via Market R - 13th L - Arch L - 15th L - S Penn Sq R - Broad R - Walnut Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "20th & Locust",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 NB via 20th R - Locust R - Rittenhouse Sq L - 18th R - Locust L - Broad R - S Penn Sq R - Market Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "18",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Oxford Ave & Rockwell Ave ",
+        "end_location": "Oxford Ave & Loney St ",
+        "start_date_time": "11/20/2026   8:07 AM",
+        "end_date_time": "12/4/2026   4:00 PM",
+        "current_message": " 7am - 4pm Weekdays until 12/4/26 EB via - Oxford Ave   R  - Rockwell  Ave (Lay over on Rockwell Ave  at Rhawn St.) "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Oxford Ave & Rockwell Ave ",
+        "end_location": "Oxford Ave & Loney St ",
+        "start_date_time": "11/20/2026   8:09 AM",
+        "end_date_time": "12/4/2026   4:00 PM",
+        "current_message": " 7am - 4pm Weekdays until  12/4/26 WB via - Rockwell  Ave L  - Rhawn St L  - Oxford Ave  Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "19",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Bridge repair & Weight restriction",
+        "start_location": "Krewstown Rd & Bloomfield Ave ",
+        "end_location": "Krestown Rd Btwn Algon & Bloomfield ",
+        "start_date_time": "8/4/2026  11:56 AM",
+        "end_date_time": "12/31/2027  11:00 PM",
+        "current_message": " 24/7 until 12/31/27 ( Algon Ave Trips )  SB via Krewstown Rd R - Bloomfield Ave  L  - Verree Rd L  - Rhawn St R - Algon Ave Reg Rt "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Bridge repair & Weight restriction",
+        "start_location": "Algon Ave  & Rhawn St",
+        "end_location": "Krestown Rd Btwn Algon & Bloomfield ",
+        "start_date_time": "8/4/2026  11:53 AM",
+        "end_date_time": "12/31/2027  11:00 PM",
+        "current_message": " 24/7 until 12/31/27 ( Algon Ave Trips )  NB via Algon Ave   L  - Rhawn St R - Verree Rd R - Bloomfield Ave L  - Krewstown Rd Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Bridge repair & Weight restriction",
+        "start_location": "Dungan Rd  & Rhawn St",
+        "end_location": "Krestown Rd Btwn Algon & Bloomfield ",
+        "start_date_time": "8/4/2026  12:01 PM",
+        "end_date_time": "12/31/2027  11:00 PM",
+        "current_message": " 24/7 until 12/31/27 ( Dungan Rd Trips ) NB via Dungan Rd   L  - Rhawn St R - Verree Rd R - Bloomfield Ave  L  - Krewstown Rd  Reg Rt "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Bridge repair & Weight restriction",
+        "start_location": "Krewstown Rd &  Bloomfield Ave ",
+        "end_location": "Krestown Rd Btwn Algon & Bloomfield ",
+        "start_date_time": "8/4/2026  12:05 PM",
+        "end_date_time": "12/31/2027  11:00 PM",
+        "current_message": " 24/7 until 12/31/27 ( Dungan Rd Trips ) SB via Krewstown Rd  R - Bloomfield Ave  L  - Verree Rd L  - Rhawn St  R - Dungan Rd  Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "20",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Accident ",
+        "start_location": "Bustleton & Penn",
+        "end_location": "Bustleton & Cheltenham ",
+        "start_date_time": "11/25/2026   9:48 PM",
+        "end_date_time": "11/26/2026  12:00 AM",
+        "current_message": " Until 12am on 11/26/26 SB via Bustleton L  - Penn L  - Ridge R - into Bus Way  "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Accident ",
+        "start_location": "Trackless trolley Yard & Penn",
+        "end_location": "Bustleton & Cheltenham ",
+        "start_date_time": "11/25/2026   9:46 PM",
+        "end_date_time": "11/26/2026  12:00 AM",
+        "current_message": " Until 12am on 11/26/26 NB via Trackless trolley  Yard R - Penn R  - Bustleton Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "22",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Transit Stop Removal ",
+        "start_location": "Easton Rd & Old York Rd ",
+        "end_location": "",
+        "start_date_time": "4/5/2026   5:50 AM",
+        "end_date_time": "5/1/2028   5:30 PM",
+        "current_message": " Discontinued Transit Stop At Easton & Old York Rd Until 05/01/2028 "
+      }
+    ]
+  },
+  {
+    "route_id": "23",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction",
+        "start_location": "Germantown & Erie",
+        "end_location": "",
+        "start_date_time": "8/31/2026   8:16 PM",
+        "end_date_time": "4/30/2027  11:59 PM",
+        "current_message": " Effective 8/10/26  until 4/30/2027 SB Transit Stop at  Germantown & Erie is  Discontinued due to  Construction. Please  accomodate at  Germantown & Broad transit  stop."
+      }
+    ]
+  },
+  {
+    "route_id": "24",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Route Change/Layover Change",
+        "start_location": "Huntingdon Pk & Station Dr",
+        "end_location": "Gloria Dei Towers & Maner Discontinued ",
+        "start_date_time": "10/9/2026  12:23 PM",
+        "end_date_time": "12/31/2027   4:00 PM",
+        "current_message": " Until 12/31/27 at 4pm  Gloria Dei Tower/Manor   Trips Only NB Via Gloria Dei R - Welsh , R - Huntingdon  Pike, Turn Right Into Holy  Redeemer DR Recover NB On Huntingdon  pk Across From Holy Red  Hsp(RT 88 STAND)"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Route Change/Layover Change",
+        "start_location": "Bethayres Station ",
+        "end_location": "Gloria Dei Towers & Maner Discontinued ",
+        "start_date_time": "10/9/2026  12:27 PM",
+        "end_date_time": "12/31/2027   4:00 PM",
+        "current_message": " Until 12/31/27 at 4pm  Gloria Dei Tower/Manor   Trips Only/ Leave 5min  Before Time Via Huntingdon Pke L  - Welsh L  - Gloria Dei  Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "26",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Storm Water Installation",
+        "start_location": "Battersby & Devereaux",
+        "end_location": "",
+        "start_date_time": "10/7/2026   9:01 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Discontinued Transit Stop  at Battersby & Devereaux  until Further Notice"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Harbison & Frankford ",
+        "end_location": "Battersby btwn Harbison & Devereaux",
+        "start_date_time": "10/12/2026   8:26 AM",
+        "end_date_time": "12/12/2026   8:00 AM",
+        "current_message": " Until 8am 12/12/26 Frankford Trips Only EB via Harbison ave  R - Frankford Reg Rt  "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Frankford & Harbison ",
+        "end_location": "Battersby btwn Harbison & Devereaux",
+        "start_date_time": "10/12/2026   8:28 AM",
+        "end_date_time": "12/12/2026   8:00 AM",
+        "current_message": " Until 8am 12/12/26 Frankford Trips Only WB via Frankford ave L -  Harbison  Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "27",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "JFK Blvd & Broad St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 NB via JFK Blvd  R - Broad St  R - Vine St  L  - 13th St  L  - Vine St  R - 16th St    Reg Rt "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "JFK & Broad",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 NB via JFK R - Broad R - Vine L - 13th L - Vine R - 16th Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "30",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "41st & Powelton ",
+        "end_location": "41st & Powelton ",
+        "start_date_time": "11/23/2026  11:06 AM",
+        "end_date_time": "1/1/2027   3:00 PM",
+        "current_message": " Weekdays 6am - 3pm Until  1/1/27 WB via 41st St L -  Powelton Ave R - 42nd St L - Haverford Ave Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "31",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction",
+        "start_location": "34th & Chestnut ",
+        "end_location": "",
+        "start_date_time": "11/16/2026   8:33 AM",
+        "end_date_time": "7/1/2027  11:59 PM",
+        "current_message": " 24/7 until 11:59pm on 7-1-27 EB via 34th  L-Chestnut,  L-33rd,  R-Market,  Reg Rt  24/7 11/16/26- 07/01/27"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "30th & Market ",
+        "end_location": "22nd & Market ",
+        "start_date_time": "10/13/2026   9:30 AM",
+        "end_date_time": "10/31/2027  11:59 PM",
+        "current_message": " Until 11:59 pm  10/31/27 EB via Market  R-30th L-Chestnut  L-22nd R-Market Reg Rt  "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Bridge Construction ",
+        "start_location": "Market & 23rd Sts",
+        "end_location": "Market & Schuylkill Ave",
+        "start_date_time": "10/16/2026   8:14 AM",
+        "end_date_time": "10/16/2027   4:00 PM",
+        "current_message": " Until 10/16/27 at 4pm WB via Market St L  - 23rd St R - Walnut St R - 33rd St Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Market & 30th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 EB via Market R - 30th L - Chestnut R - Broad Take recovery at Broad &  Walnut"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Broad & Walnut",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 WB via Broad  R - Walnut R - Schuylkill Ave L - Arch R - JFK R - Market Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "ABC Thanksgiving Day Parade Set Up ",
+        "start_location": "Broad & Chestnut ",
+        "end_location": "Market btwn 23rd & 19th ",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am 11/26/26 EB via Chestnut St R - Broad St Take Recovery On Broad  & Walnut St "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "ABC Thanksgiving Day Parade Set Up ",
+        "start_location": "Broad & Walnut ",
+        "end_location": "Market btwn 23rd & 19th ",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am 11/26/26 WB via Broad St  R - Walnut St  Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "32",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "Broad & Chestnut Sts",
+        "end_location": "JFK Blvd btwn 17th & 30th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 NB via Broad St R - Chestnut St L  - 13th St L  - Vine St R -16th St L  - Ridge Ave R - 29th St R - Hunting Park Ave,Reg R"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "Pennsylvania Ave & Spring Garden St",
+        "end_location": "JFK Blvd btwn 17th & 30th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 SB via Pennsylvania Ave L  - Spring Garden St R - Broad St  R - Arch St  L  - 15th St  Reg Rt "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "JFK & Broad ",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 NB via JFK R - Broad R - Vine L - 13th L - Vine R - 16th L - Spring Garden R - Pennsylvania Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Pennsylvania & Spring Garden",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 SB via Pennsylvania L - Spring Garden R - Broad R - Arch L - 15th Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "33",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "JFK & Broad",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 NB via JFK R - Broad R - Vine L - 13th L - Vine R - 16th L - Ridge R - 19th Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "19th & Spring Garden",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26-26 SB via 19th L - Spring Garden R - Broad R - Arch L - 15th Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "JFK Blvd & Broad St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 NB via JFK Blvd  R - Broad St  R - Vine St  L  - 13th St  L  - Vine St  R - 16th St  L  - Ridge Ave  Reg Rt "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "19th St & Spring Garden St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 SB via 19th St  L  - Spring Garden St  R - Broad St  R - Arch St  L  - 15th St   Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "37",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Tinicum Blvd & Batrum Ave ",
+        "end_location": "PNC Center ",
+        "start_date_time": "9/8/2026  10:15 AM",
+        "end_date_time": "12/30/2026   4:00 PM",
+        "current_message": " 24/7 until 4pm 12/30/26 (PNC Trips) EB via Tinicum Blvd  R - Batrum Ave  Reg Rt "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Tinicum Blvd & 90th St ",
+        "end_location": "PNC Center ",
+        "start_date_time": "9/8/2026  10:17 AM",
+        "end_date_time": "12/30/2026   4:00 PM",
+        "current_message": " 24/7 until 4pm 12/30/26 (CTC Trips ) WB via Tinicum Blvd  L  - 90th St  L  - Tinicum Blvd  L  - 88th St  L  - Batrum Ave  Reg Rt "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Tinicum Blvd & 90th St ",
+        "end_location": "PNC Center ",
+        "start_date_time": "9/8/2026  10:19 AM",
+        "end_date_time": "12/30/2026   4:00 PM",
+        "current_message": " 24/7 until 4pm 12/30/26 (CTC Trips ) EB via  Batrum Ave  R - 89th St  L  - Tinicum Blvd  Reg Rt "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Tinicum Blvd & 90th St ",
+        "end_location": "PNC Center ",
+        "start_date_time": "9/8/2026  10:10 AM",
+        "end_date_time": "12/30/2026   4:00 PM",
+        "current_message": " 24/7 until 4pm 12/30/26 (PNC Trips) WB via Tinicum Blvd  L  - 90th St  L  - Tinicum Blvd  (Layover on Tinicum Blvd  Btwn 89th St & 90th St )"
+      }
+    ]
+  },
+  {
+    "route_id": "38",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "34th & Chestnut",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/25/2026   2:00 AM",
+        "end_date_time": "11/27/2026  12:00 PM",
+        "current_message": " until 12pm on 11-27-26 EB via 34th L - Chestnut Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Market & 13th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/25/2026   2:00 AM",
+        "end_date_time": "11/27/2026  12:00 PM",
+        "current_message": " until 12pm on 11-27-26 WB via Market R - 13th,  L - Arch L - 15th,  L - S Penn Sq R - Broad,  R - Walnut R - Schuylkill L - Arch,  R - JFK R - Market, R - 33rd L - Mantua Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "40",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "41st & Powelton ",
+        "end_location": "41st & Powelton ",
+        "start_date_time": "11/23/2026  11:02 AM",
+        "end_date_time": "1/1/2027   3:00 PM",
+        "current_message": " Weekdays 6am - 3pm Until  1/1/27 WB via 41st St L -  Powelton Ave R - 42nd St R - Haverford Ave L -  41st St Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "43",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Close Clearance",
+        "start_location": "Spring Garden & Front",
+        "end_location": "Farimount & Beach",
+        "start_date_time": "9/17/2026   7:10 PM",
+        "end_date_time": "3/30/2027   4:30 AM",
+        "current_message": " Spring Garden Station Trips  Only! 24/7 until Further Notice EB via Spring Garden L -  Front R - Fairmount R - Delaware R - Spring Garden Reg Rt to Layover Location"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Spring Garden & 31st",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/27/2026  12:00 PM",
+        "current_message": " until 12pm on 11-27-26 EB via Spring Garden L - 31st R - 34th R - Girard R - 29th L - Pennsylvania L - Spring Garden Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Spring Garden & Pennsylvania",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/27/2026  12:00 PM",
+        "current_message": " until 12pm on 11-27-26 WB via Spring Garden R - Pennsylvania R - 27th L - Girard L - 34th R - Haverford Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "ABC Thanksgiving Day Parade Set Up ",
+        "start_location": "31st & Spring Garden ",
+        "end_location": "Market btwn 23rd & 19th ",
+        "start_date_time": "11/24/2026   7:50 AM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am 11/26/26 EB via Spring Garden St L -  31st St R - 34th St R - Girard Ave R - 29th St L -  Pennsylvania Ave L -  Spring Garden St Reg Rt "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "ABC Thanksgiving Day Parade Set Up ",
+        "start_location": "Spring Graden & Pennsylvania ",
+        "end_location": "Market btwn 23rd & 19th ",
+        "start_date_time": "11/24/2026   7:50 AM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 WB via Spring Garden St R - Pennsylvania Ave R - 27th St L -  Girard Ave L -  34th St R - Haverford Ave Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "44",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "ABC Thanksgiving Day Parade Set Up ",
+        "start_location": "Broad & Chestnut ",
+        "end_location": "Market btwn 23rd & 19th ",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am 11/26/26 EB via Chestnut St L -  Broad St R - Penn Sq R - Market St Reg Rt "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Thanksgiving Parade Set Up Phase 2",
+        "start_location": "Market St & 13th St ",
+        "end_location": "JFK/17th to 30th & Market 23rd to 19th",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " Until 2am on Thurs 11/26/26 WB via Market St  R - 13th St  L  - Arch St  L  - 15th St L  - S. Penn Sq R - Broad St R - Walnut St  R - Schuylkill Ave  Reg Rt "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "30th & Chestnut",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 EB via 30th L - Chestnut L - Broad R - S Penn Sq Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Market & 13th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 WB via Market R - 13th L - Arch L - 15th L - S Penn Sq R - Broad R - Walnut R - Schuylkill Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "5th St & Market ",
+        "end_location": "5th St & Market ",
+        "start_date_time": "8/24/2026   8:13 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 WB 5th St & Market St  Transit Stop discontinued  until 12/3126 "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "5th St & Market ",
+        "end_location": "5th St & Market ",
+        "start_date_time": "8/24/2026   8:12 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 EB 5th St & Market St  Transit Stop discontinued  until 12/31/26 "
+      }
+    ]
+  },
+  {
+    "route_id": "47",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "6th St & Erie Ave ",
+        "end_location": "6th St & Erie Ave ",
+        "start_date_time": "10/20/2026   7:34 AM",
+        "end_date_time": "11/27/2026   5:00 PM",
+        "current_message": " 24/7 until 11-27-26 SB via 6th St  L  - Erie Ave  R - 2nd St  R - Glenwood Ave  L  - 6th St  Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "48",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Arch & Broad",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 NB via Arch R - Broad R - Vine L - 13th,  L - Vine R - 16th L - Spring Garden R - Pennsylvania R - 27th Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Pennsylvania & Fairmount",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 SB via Pennsylvania L - Fairmount R - 23rd L - Spring Garden R - Broad R - Arch L - 15th Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving Parade Set up phase 2",
+        "start_location": "Pennsylvania & Fairmount Aves",
+        "end_location": "Market St btw 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 - 2am on  11/26/26 SB via Pennsylvania Ave L  - Fairmount Ave R - 23rd St L  - Spring Garden St R - Broad St R - Arch St L  - 15th St, Reg Rt "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Parade Set up phase 2",
+        "start_location": "Arch & Broad Sts",
+        "end_location": "Market St btw 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 - 2am on  11/26/26 NB via Arch St R - Broad St,R - Vine St L  - 13th St,L  - Vine St R - 16th St L  - Spring Garden St R - Pennsylvania Ave R - 27th St, Reg Rt "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction",
+        "start_location": "5th & Market",
+        "end_location": "5th & Market",
+        "start_date_time": "8/24/2026   7:42 AM",
+        "end_date_time": "12/31/2026   4:30 AM",
+        "current_message": " Discontinued transit stop at  5th & Market     due  to  Construction"
+      }
+    ]
+  },
+  {
+    "route_id": "49",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Hazard",
+        "start_location": "Convention btw Health Science  & 33rd St",
+        "end_location": "Convention btw Health Science  & 33rd St",
+        "start_date_time": "9/30/2026   4:17 PM",
+        "end_date_time": "9/30/2027  11:59 PM",
+        "current_message": " Discontinue the transit stop  NB on  Convention Ave  between   Health Science Dr and 33rd  Street until  further notice. "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Close Clearance ",
+        "start_location": "University Ave at The VA Hospital ",
+        "end_location": "University Ave at The VA Hospital ",
+        "start_date_time": "9/17/2026   3:53 PM",
+        "end_date_time": "12/31/2026  12:59 AM",
+        "current_message": " Until Further Notice Discontinued Transit Stop  SB Only due to Traffic &  Close Clearance"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "Market & Schuylkill Ave ",
+        "end_location": "Market & Schuylkill Ave ",
+        "start_date_time": "8/22/2026  11:02 PM",
+        "end_date_time": "12/20/2026   6:00 PM",
+        "current_message": " Until Further notice  SB Transit stop at Market &  Schuylkill Ave discontinued  due to construction "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "Market & Schuylkill Ave  ",
+        "end_location": "Market & Schuylkill Ave  ",
+        "start_date_time": "8/22/2026  11:01 PM",
+        "end_date_time": "12/20/2026   6:00 PM",
+        "current_message": " Until Further notice  SB Transit Stop at  Market & Schuylkill Ave is Discontinued due to  Construction "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "Broad & Chestnut Sts",
+        "end_location": "JFK Blvd btwn 17th & 30th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 NB via Chestnut St L  - Broad St R - S. Penn Sq L  - JFK Blvd R - Broad St R - Vine St,L-13th St,L-Vine, R - 16th,L-Spring Garden R - Pennsylvania,Rg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "23rd St & Spring Garden St ",
+        "end_location": "JFK Blvd btwn 17th & 30th St",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 SB via 23rd St L  - Spring Garden St R - Broad St R - Arch St L  - 15th St L  - S Penn Sq. R  - Broad St R - Walnut St , Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Market & 30th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 NB via Market R - 30th,  L - Chestnut L - Broad,  R - S Penn Sq L - JFK, R - Broad R - Vine,  L - 13th L - Vine,  R - 16th L - Spring Garden R - Pennsylvania Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "23rd & Spring Garden",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 SB via 23rd L - Sping Garden R - Broad R -Arch,  L - 15th L - S Penn Sq R - Broad,  R - Walnut R - Schuylkill L - Market Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "50",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Accident ",
+        "start_location": "Bustleton & Penn",
+        "end_location": "Bustleton & Cheltenham ",
+        "start_date_time": "11/25/2026   9:48 PM",
+        "end_date_time": "11/26/2026  12:00 AM",
+        "current_message": " Until 12am on 11/26/26 SB via Bustleton L  - Penn L  - Ridge R - into Bus Way  "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Accident ",
+        "start_location": "Trackless trolley Yard & Penn",
+        "end_location": "Bustleton & Cheltenham ",
+        "start_date_time": "11/25/2026   9:46 PM",
+        "end_date_time": "11/26/2026  12:00 AM",
+        "current_message": " Until 12am on 11/26/26 NB via Trackless trolley  Yard R - Penn R  - Bustleton Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "54",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "Transit Stop Removal ",
+        "start_location": "Garney and Lehigh",
+        "end_location": "",
+        "start_date_time": "11/20/2026   9:18 PM",
+        "end_date_time": "12/31/2027  11:59 PM",
+        "current_message": " Discontinued Transit Stop at Garney and Lehigh Until 12/31/2027 "
+      }
+    ]
+  },
+  {
+    "route_id": "55",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Sinkhole ",
+        "start_location": "65th Ave & Broad St ",
+        "end_location": "Old York Rd Btwn 65th Ave & 66th Ave ",
+        "start_date_time": "9/23/2026  10:23 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 until 12-31-2026  SB via Broad St  R - 65th Ave  L - Old York Rd  Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "61",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction ",
+        "start_location": "Ridge Ave & Ridge Ave",
+        "end_location": "Umbria & Hermitage",
+        "start_date_time": "11/14/2026   5:41 AM",
+        "end_date_time": "12/26/2026   5:00 PM",
+        "current_message": " Mon  thru  Fri  7am -5:30pm 12/26/26 NB via Ridge Ave Stay on Ridge Ave Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "Ridge Ave & Ridge Ave",
+        "end_location": "Umbria & Hermitage",
+        "start_date_time": "11/3/2026   9:21 AM",
+        "end_date_time": "12/26/2026   5:30 PM",
+        "current_message": " Mon  thru  Fri  7am - 5:30pm 12/26/26 SB via Ridge Ave Stay on Ridge Ave Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "64",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction",
+        "start_location": "2nd & Washington",
+        "end_location": "2nd & Washington",
+        "start_date_time": "3/11/2026   7:55 AM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Discontinued Transit Stop  EB at 2nd & Washington   until 12-31-2026"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Sinkhole",
+        "start_location": "48th & Brown ",
+        "end_location": "49th & Westminster",
+        "start_date_time": "11/3/2026   6:36 AM",
+        "end_date_time": "12/31/2026   4:30 AM",
+        "current_message": " WB via 48th  L-Brown R-49th R-Westminster Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Stops Discontinued",
+        "start_location": "",
+        "end_location": "",
+        "start_date_time": "9/5/2026   8:53 PM",
+        "end_date_time": "9/15/2027   4:30 AM",
+        "current_message": " Discontinued transit stops EB   4th & Washington  Moyamensing & Washington  "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Stops Discontinued",
+        "start_location": "",
+        "end_location": "",
+        "start_date_time": "9/5/2026   8:55 PM",
+        "end_date_time": "9/15/2027   4:30 AM",
+        "current_message": " Discontinued transit stop WB  Front & Ellsworth  "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "32nd & Grays Ferry ",
+        "end_location": "",
+        "start_date_time": "9/8/2026  12:53 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 23:59 on 12/31/26  Discontinued transit stops  @ 32nd & Grays Ferry  Westbound "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "32nd & Grays Ferry ",
+        "end_location": "",
+        "start_date_time": "9/8/2026  12:52 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 23:59 on 12/31/26  Discontinued transit stops  @ 32nd & Grays Ferry  Eastbound "
+      }
+    ]
+  },
+  {
+    "route_id": "65",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction",
+        "start_location": "64th & Malvern Ave",
+        "end_location": "MalvernAve btwn 64th & Wynnewood ",
+        "start_date_time": "11/20/2026   4:00 PM",
+        "end_date_time": "6/30/2027   6:00 PM",
+        "current_message": " 6am - 6pm Mon - Fri  Until 6/30/27 NB via Malvern R - 64th L  - Lebanon L  - Wynnewood R - Malvern  Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "Malvern Ave & Wynnewood Ave",
+        "end_location": "Malvern Ave btwn 64th & Wynnewood Ave",
+        "start_date_time": "11/20/2026   4:00 PM",
+        "end_date_time": "6/30/2027   6:00 PM",
+        "current_message": " 6am - 6pm Mon - Fri  Until 6/30/27 SB via Malvern L  - Wynnewood R - Lebanon R - 64th L  - Malvern  Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "68",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Sidewalk Repair",
+        "start_location": "PNC Center ",
+        "end_location": "PNC Center",
+        "start_date_time": "9/5/2026   5:58 PM",
+        "end_date_time": "12/30/2026  12:00 PM",
+        "current_message": " Until 12-30-26 PNC EB Via Tinicum L  -90th L  -Tinicum Layover between 89th &  90th st on Tinicum "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Sidewalk Repair",
+        "start_location": "PNC Center ",
+        "end_location": "PNC Center",
+        "start_date_time": "9/5/2026   5:59 PM",
+        "end_date_time": "12/30/2026  12:00 PM",
+        "current_message": " Until 12-30-26 PNC EB Via Tinicum L  -90th L  -Tinicum Layover between 89th &  90th st on Tinicum "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Construction ",
+        "start_location": "Broad & Pattison ",
+        "end_location": "Broad & Pattison ",
+        "start_date_time": "10/1/2026   3:14 AM",
+        "end_date_time": "12/15/2026  11:59 PM",
+        "current_message": " 24/7 Until 12/15/26 11:59pm  Express Trips Only  NB via Broad  R - Pattison  L - Pennrose  L - Enterprise  Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "73",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction  ",
+        "start_location": "Tulip St & Harbison Ave ",
+        "end_location": "Bridge St & James St ",
+        "start_date_time": "11/6/2026   8:26 AM",
+        "end_date_time": "11/27/2026   3:00 PM",
+        "current_message": " Mon - Fri 8:30am - 3pm until 11/27/26 SB via Tulip St  R - Harbison Ave  R - Torresdale Ave R - Van Kirk St  R - Tacony Street  L  -  Bridge St Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "76",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction",
+        "start_location": "Venango & Tioga St",
+        "end_location": "On F between Allegheny & Ontario St",
+        "start_date_time": "11/23/2026   7:18 AM",
+        "end_date_time": "11/27/2026   4:00 PM",
+        "current_message": " 24/7 until  11-27-26 SB via Venango St R - Tioga L  - B L  - Allegheny R - F Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "79",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "32nd & Grays Ferry ",
+        "end_location": "",
+        "start_date_time": "9/8/2026  12:52 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 23:59 on 12/31/26  Discontinued transit stops  @ 32nd & Grays Ferry  Eastbound "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "32nd & Grays Ferry ",
+        "end_location": "",
+        "start_date_time": "9/8/2026  12:53 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 23:59 on 12/31/26  Discontinued transit stops  @ 32nd & Grays Ferry  Westbound "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Contractor",
+        "start_location": "Graysferry &  Washington",
+        "end_location": "29th & Reed",
+        "start_date_time": "11/23/2026   8:52 AM",
+        "end_date_time": "11/30/2026   3:00 PM",
+        "current_message": " 7am -  3pm  weekdays  until 11/30/26 EB via Graysferry R-Washington R-25th R-Snyder L-29th R-Vare R-Snyder Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "84",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction  ",
+        "start_location": "Bridge St & Torresdale Ave",
+        "end_location": "Bridge St & James St ",
+        "start_date_time": "11/6/2026   8:31 AM",
+        "end_date_time": "11/27/2026   3:00 PM",
+        "current_message": " Mon - Fri 8:30am - 3pm until 11/27/26 NB via Bridge St  L- Torresdale Ave R - Van Kirk St L- Tacony St Reg Rt   "
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction  ",
+        "start_location": "Tacony St & Harbison Ave ",
+        "end_location": "Bridge St & James St ",
+        "start_date_time": "11/6/2026   8:33 AM",
+        "end_date_time": "11/27/2026   3:00 PM",
+        "current_message": " Mon - Fri 8:30am - 3pm until 11/27/26 SB via Tacony St R - Harbison Ave  L  - Bridge St  Reg Rt   "
+      }
+    ]
+  },
+  {
+    "route_id": "88",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Storm Water Installation",
+        "start_location": "Battersby & Devereaux",
+        "end_location": "",
+        "start_date_time": "10/7/2026   9:02 PM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Discontinued Transit Stop  at Battersby & Devereaux  until Further Notice"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Street Construction",
+        "start_location": "Devereaux & Battersby",
+        "end_location": "Devereaux Between Battersby & Harbison",
+        "start_date_time": "10/12/2026   8:30 AM",
+        "end_date_time": "12/12/2026   4:30 AM",
+        "current_message": " 24-7  until  12-12-26 NB via Devereaux R- Battersby L-Frankford L- Harbison R-Battersby Reg Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Street Construction",
+        "start_location": "Battersby &  Harbison",
+        "end_location": "Devereaux Between Battersby & Harbison",
+        "start_date_time": "10/12/2026   8:39 AM",
+        "end_date_time": "12/12/2026   4:30 AM",
+        "current_message": " 24-7  until  12-12-26 SB via Battersby L- Harbison R-Frankford R-Devereaux  Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "96",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction ",
+        "start_location": "Fornance & Pine St",
+        "end_location": "Pine & Brown St",
+        "start_date_time": "11/24/2026  10:37 AM",
+        "end_date_time": "11/27/2026   4:00 PM",
+        "current_message": " Mon - Fri  7am - 4pm Until 11/27/26  NB via Pine St R - W Fornance St L  - Powell St L  - W Brown St R - Pine St Rer  Rt"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction ",
+        "start_location": "Pine & Brown St",
+        "end_location": "Pine & Brown St",
+        "start_date_time": "11/24/2026  10:52 AM",
+        "end_date_time": "11/27/2026   4:00 PM",
+        "current_message": " Mon - Friday 7am - 4pm  Until 11/27/26 SB via Pine St L  - W Brown St R - Powell St R - W Fornance St L  - Pine St Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "97",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Utility Work",
+        "start_location": " Cedar Grove &  Butler ",
+        "end_location": " Cedar Grove & Joshua",
+        "start_date_time": "9/4/2026   9:41 AM",
+        "end_date_time": "12/31/2026   3:00 PM",
+        "current_message": " Mon - Fri  9am - 3pm until 12/31/26 EB via Cedar Grove  R- Butler  R- Ridge  L- Joshua   Reg Rt  "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Utility Work",
+        "start_location": "Joshua & Ridge",
+        "end_location": "Joshua &  Cedar Grove",
+        "start_date_time": "9/4/2026   9:42 AM",
+        "end_date_time": "12/31/2026   3:00 PM",
+        "current_message": " Mon - Fri  9am - 3pm until 12/31/26 WB via Joshua  R- Ridge  L- Butler  L- Cedar Grove  Reg Rt  "
+      }
+    ]
+  },
+  {
+    "route_id": "103",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction",
+        "start_location": "West Chester Pike & Township line ",
+        "end_location": "",
+        "start_date_time": "10/5/2026  10:16 AM",
+        "end_date_time": "11/30/2026   6:00 PM",
+        "current_message": " Weekdays only 7:40am -  6:00 pm  NB via Township Line R- West Chester Pike R - Darby Road Regular Route"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Construction",
+        "start_location": "Darby Road & West Chester Pike ",
+        "end_location": "",
+        "start_date_time": "10/5/2026  10:18 AM",
+        "end_date_time": "11/30/2026   6:00 PM",
+        "current_message": " Weekdays only  7:40 am -  6:00 pm SB via Darby Road L - West Chester Pike L-Township Line Regular Route"
+      }
+    ]
+  },
+  {
+    "route_id": "108",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction",
+        "start_location": "66th & Greenway",
+        "end_location": "",
+        "start_date_time": "8/5/2026   9:05 AM",
+        "end_date_time": "12/1/2026   4:00 PM",
+        "current_message": " 8am - 4pm Mon - Fri until  12-1-2026 SB via Greenway R - 66th L - Woodland R - 65th Reg rte "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Construction",
+        "start_location": "65th & Woodland",
+        "end_location": "",
+        "start_date_time": "8/5/2026   9:09 AM",
+        "end_date_time": "12/1/2026   4:00 PM",
+        "current_message": " 8am - 4pm Mon - Fri until  12-1-2026 NB via 65th L - Woodland R - 66th L - Greenway Reg rte"
+      },
+      {
+        "route_direction": "SB",
+        "reason": "Sidewalk Repair",
+        "start_location": "PNC Center",
+        "end_location": "PNC Center",
+        "start_date_time": "9/5/2026   6:00 PM",
+        "end_date_time": "12/30/2026  12:00 PM",
+        "current_message": " Until 12-30-26 PNC SB Via Tinicum R - 89th  L  -Tinicum RegRt "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Sidewalk Repair",
+        "start_location": "PNC Center ",
+        "end_location": "PNC Center",
+        "start_date_time": "9/5/2026   6:01 PM",
+        "end_date_time": "12/30/2026  12:00 PM",
+        "current_message": " Until 12-30-26 PNC NB Via Tinicum R - 90th L  -Tinicum RegRt "
+      }
+    ]
+  },
+  {
+    "route_id": "114",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Pot Hole",
+        "start_location": "9th & Morton ",
+        "end_location": "Saville btwn 11th & 12th Sts",
+        "start_date_time": "9/14/2026   4:21 PM",
+        "end_date_time": "12/31/2026   4:00 PM",
+        "current_message": " 7am - 6pm  Mon - Fri until 12/31/26 EB via 9th St L  - Morton Ave turns to  Chester Pk Reg Rt "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Pot Hole",
+        "start_location": "Chester Pk/Morton Ave & 9th St",
+        "end_location": "Saville btwn 11th & 12th Sts",
+        "start_date_time": "9/14/2026   4:21 PM",
+        "end_date_time": "12/31/2026   4:00 PM",
+        "current_message": " 7am - 6pm  Mon - Fri until 12/31/26 WB via Chester Pk turns to  Morton Ave R - 9th  Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "115",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Sidewalk Repair",
+        "start_location": "PNC Center",
+        "end_location": "PNC Center",
+        "start_date_time": "9/5/2026   6:00 PM",
+        "end_date_time": "12/30/2026  12:00 PM",
+        "current_message": " Until 12-30-26 PNC SB Via Tinicum R - 89th  L  -Tinicum RegRt "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Sidewalk Repair",
+        "start_location": "PNC Center ",
+        "end_location": "PNC Center",
+        "start_date_time": "9/5/2026   6:01 PM",
+        "end_date_time": "12/30/2026  12:00 PM",
+        "current_message": " Until 12-30-26 PNC NB Via Tinicum R - 90th L  -Tinicum RegRt "
+      }
+    ]
+  },
+  {
+    "route_id": "124",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Arch & 15th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 WB via Arch L - 15th L - S PEnn Sq R - Broad R - Walnut R - Schuylkill Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "30th & Chestnut Sts",
+        "end_location": "Market St btwn 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 EB via 30th St L  - Chestnut Sts Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "Arch & 15th Sts",
+        "end_location": "Market St btwn 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 WB via Arch St L  - 15th St L  - S Penn Sq R - Broad St R - Walnut St R - Schuylkill Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "125",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "Arch & 15th Sts",
+        "end_location": "Market St btwn 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 WB via Arch St L  - 15th St L  - S Penn Sq R - Broad St R - Walnut St R - Schuylkill Reg Rt "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "30th & Chestnut Sts",
+        "end_location": "Market St btwn 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 EB via 30th St L  - Chestnut Sts Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Arch & 15th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 WB via Arch L - 15th L - S PEnn Sq R - Broad R - Walnut R - Schuylkill Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "128",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Construction  ",
+        "start_location": "Radcliffe & Monroe ",
+        "end_location": "Radcliffe btwn Jefferson & Pond ",
+        "start_date_time": "10/27/2026   8:16 AM",
+        "end_date_time": "1/30/2027   4:00 PM",
+        "current_message": " 7am - 4pm  Mon - Fri until 1/30/27 at  4pm SB via Radcliffe Stay on Radclife at Monroe Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Construction  ",
+        "start_location": "Radcliffe & Jefferson ",
+        "end_location": "Radcliffe btwn Jefferson & Pond ",
+        "start_date_time": "10/27/2026   8:18 AM",
+        "end_date_time": "1/30/2027   4:00 PM",
+        "current_message": " 7am - 4pm  Mon - Fri until 1/30/27 at  4pm NB via Radcliffe Stay on Radcliffe at  Jefferson Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "129",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Long over hanging branch ",
+        "start_location": "Frost & Ford",
+        "end_location": "Frost & Ford",
+        "start_date_time": "9/30/2026   6:51 PM",
+        "end_date_time": "12/31/2027  12:00 PM",
+        "current_message": " Discontinued Transit Stop  NB Frost & Ford 24/7"
+      }
+    ]
+  },
+  {
+    "route_id": "490",
+    "route_info": [
+      {
+        "route_direction": "INBOUND",
+        "reason": "Traffic Pattern",
+        "start_location": "Fox  Chasse  Loop  - Verree & Marchman",
+        "end_location": "Fox  Chasse  Loop  - Verree & Marchman",
+        "start_date_time": "3/6/2026  11:03 AM",
+        "end_date_time": "3/6/2030   4:00 PM",
+        "current_message": " 7am -4pm  weekdays  unti 3-6-30 EB via Loney R-Fillmore St,  R-Huntingdon Pike L-Rhawn  Reg Rt "
+      }
+    ]
+  },
+  {
+    "route_id": "B1 OWL",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Safety ",
+        "start_location": "15th & Market ",
+        "end_location": "15th & Market ",
+        "start_date_time": "8/19/2026   1:35 AM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 12/31/26 11:59pm SB When servicing the transit  stop at 15th Street & Market  Street, please use the  designated Clothespin stop  as follows: Pick up and  discharge passengers on  15th st, S. Market St (  Clothespin Side )   "
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Safety ",
+        "start_location": "15th & MArket ",
+        "end_location": "15th & Market ",
+        "start_date_time": "8/19/2026   1:37 AM",
+        "end_date_time": "12/31/2026  11:59 PM",
+        "current_message": " Until 12/31/26 11:59pm NB  When servicing the transit  stop at 15th Street & Market  Street, please use the  designated Clothespin stop  as follows: Pick up and  discharge passengers on  15th & Market ( Clothespin  Side ) "
+      }
+    ]
+  },
+  {
+    "route_id": "K",
+    "route_info": [
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Midvale Ave & Henry Ave",
+        "end_location": "Midvale Ave Btwn Fox St & Henry St ",
+        "start_date_time": "11/23/2026   8:51 AM",
+        "end_date_time": "11/27/2026   4:00 PM",
+        "current_message": " Mon - Fri 7am - 4pm until 11/27/26 EB via Midvale Ave R - Henry Ave L  - Queen Ln L  - Stokley St R - Midvale Ave Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Queen Ln & Henry Ave",
+        "end_location": "Midvale Ave Btwn Fox St & Henry St ",
+        "start_date_time": "11/23/2026   8:52 AM",
+        "end_date_time": "11/27/2026   4:00 PM",
+        "current_message": " Mon - Fri 7am - 4pm until 11/27/26 WB via Queen Ln R - Henry Ave L  - Midvale Ave Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "51",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Contractors ",
+        "start_location": "Wister & Chelten ",
+        "end_location": "Wister btwn Church & Spencer ",
+        "start_date_time": "11/23/2026  12:00 PM",
+        "end_date_time": "11/30/2026   4:00 PM",
+        "current_message": " 7am - 4pm Mon - Fri until 11/30/26 SB via Wister  L  -Chelton Ave R - Limekiln Pk turns to 20th  St L  - Nedro Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Contractors ",
+        "start_location": "Nedro & 20th St",
+        "end_location": "Wister btwn Church & Spencer ",
+        "start_date_time": "11/23/2026  12:00 PM",
+        "end_date_time": "11/30/2026   4:00 PM",
+        "current_message": " 7am - 4pm Mon - Fri until 11/30/26 NB via Nedro R - 20th St L  - Chelten Ave R - Wister Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "L1 OWL",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "15th & Chestnut",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 WB via 15th L - Chestnut R - Broad R - Walnut R - Schuylkill L - Market Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "6 ABC Dunkin Donuts Thanksgiving Parade",
+        "start_location": "Market & 30th",
+        "end_location": "JFK btwn 20th & 15th/ Art Museum 16th ",
+        "start_date_time": "11/26/2026   2:00 AM",
+        "end_date_time": "11/26/2026  10:00 PM",
+        "current_message": " 2am - 10pm on 11-26--26 EB via Market R - 30th L - Chestnut L - Broad R - S Penn Sq R - Market Reg Rt"
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "15th & Chestnut Sts",
+        "end_location": "Market St btwn 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 WB via 15th St L  - Chestnut St R - Broad St R - Walnut St R - Schuylkill L  - Market St Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Thanksgiving Day Parade Phase 2",
+        "start_location": "Market & 30th St",
+        "end_location": "Market St btwn 23rd & 19th Sts",
+        "start_date_time": "11/25/2026   3:00 PM",
+        "end_date_time": "11/26/2026   2:00 AM",
+        "current_message": " 3pm on 11/25/26 to 2am on  11/26/26 EB via Market St R - 30th St L  - Chestnut St L  - Broad St R - S. Penn Sq R - Market St Reg Rt"
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "5th St & Market ",
+        "end_location": "5th St & Market ",
+        "start_date_time": "8/24/2026   8:11 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 EB 5th St & Market St  Transit Stop discontinued  until 12/3126 "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "5th St & Market ",
+        "end_location": "5th St & Market ",
+        "start_date_time": "8/24/2026   8:11 AM",
+        "end_date_time": "12/31/2026  11:00 PM",
+        "current_message": " 24/7 WB 5th St & Market St  Transit Stop discontinued  until 12/3126 "
+      },
+      {
+        "route_direction": "EB",
+        "reason": "Construction ",
+        "start_location": "Market & Schuykill ",
+        "end_location": "22nd & Market ",
+        "start_date_time": "8/24/2026   1:31 AM",
+        "end_date_time": "10/31/2027  11:59 PM",
+        "current_message": " Until 11:59pm 10/31/27 EB via Market, L-Schuylkill,  R-JFK,  R-20th,  L-Market, Reg Rt  "
+      },
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "JFK & Schuylkill",
+        "end_location": "22nd & Market",
+        "start_date_time": "8/24/2026   1:29 AM",
+        "end_date_time": "10/31/2027  11:59 PM",
+        "current_message": " Until 11:59pm 10/31/27 W/B via JFK,  R-Schuylkill,  L-Arch,  L-30th,  R-Market,  Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "82",
+    "route_info": [
+      {
+        "route_direction": "WB",
+        "reason": "Construction ",
+        "start_location": "Queen Ln & Stokley St ",
+        "end_location": "Henry Ave Btwn Fox St & Midvale ",
+        "start_date_time": "11/23/2026   8:45 AM",
+        "end_date_time": "11/27/2026   4:00 PM",
+        "current_message": " Mon - Fri 7am - 4pm until  11/27/26 WB via Queen Ln  L  - Stokley St  L  - Coulter St  (Layover on Coulter St &  Henry Ave) "
+      }
+    ]
+  },
+  {
+    "route_id": "LUCYGO",
+    "route_info": [
+      {
+        "route_direction": "NB",
+        "reason": "Construction",
+        "start_location": "38th & Warren",
+        "end_location": "Presbyterian",
+        "start_date_time": "6/4/2025   3:30 PM",
+        "end_date_time": "1/1/2027  12:00 AM",
+        "current_message": " 24/7 Detour From  02/14/2025-01/2027 Via 38th  Alight At 38th & Filbert R - Warren R - 37th  R - Cutberth L  - 38th Temp Stop At 38th & Filbert Reg Rt"
+      }
+    ]
+  },
+  {
+    "route_id": "LUCYGR",
+    "route_info": [
+      {
+        "route_direction": "LOOP",
+        "reason": "Construction",
+        "start_location": "38th & Market",
+        "end_location": "38th & Warren",
+        "start_date_time": "4/20/2026   1:23 PM",
+        "end_date_time": "1/1/2027  12:00 AM",
+        "current_message": " 24-7  1-1-27 WB via Market R-38th Reg Rt"
+      },
+      {
+        "route_direction": "NB",
+        "reason": "Hazard",
+        "start_location": "Convention btw Health Science  & 33rd St",
+        "end_location": "Convention btw Health Science  & 33rd St",
+        "start_date_time": "9/30/2026   4:17 PM",
+        "end_date_time": "9/30/2027  11:59 PM",
+        "current_message": " Discontinue the transit stop  NB on  Convention Ave  between   Health Science Dr and 33rd  Street until  further notice. "
+      }
+    ]
+  },
+   {
+    "route_id": "DEMO",
+    "route_info": [
+      {
+        "route_direction": "SB",
+        "reason": "Jingle",
+        "start_location": "Broad St & Constitution",
+        "end_location": "Constitution & 11th",
+        "start_date_time": "12/11/2026   1:23 PM",
+        "end_date_time": "12/12/2026  12:00 AM",
+        "current_message": " 24-7  1-1-27 SB via Broad R-11th Reg Rt"
+      }
+    
+    ]
+  }
+]
