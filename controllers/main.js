@@ -5,14 +5,66 @@
 //         .then(response => response.json())
 //         .then((hospitals) => {})
 
+/*ISSUES: 
+
+1. Detours not accounting for days between start_date_time and end_date_time
+2. Races that occur over multiple days might not be taking in detours on all days
+
+*/
+
+const demoDetours = require("../septa-detours-11-25-26.json");
+const useDemo = false;
 
 const SEPTA_URL = `https://www3.septa.org/api/BusDetours/index.php`;
 
-async function getDetoursForRace(raceDay){
-    const streetName = (street || "").replace(/^\d+\s*/, "").trim().toLowerCase();
+const parseDate = (str) => {
 
-    const response = await fetch(SEPTA_URL);
-    const detours = await response.json();
+    const d = new Date(str);
+    return isNaN(d) ? null : d;
+}
+
+async function loadDetours(){
+     if(useDemo) return demoDetours;
+     const response = await fetch(SEPTA_URL);
+     return response.json();
+
+}
+
+async function getDetoursForRace(raceDay, street){
+
+    const dayStart = new Date(raceDay.getFullYear(), raceDay.getMonth(), raceDay.getDate());
+    const dayEnd = new Date(dayStart.getTime() + 24 * 60 * 60 * 1000);
+
+    const septaData = await loadDetours();
+
+    const allRoutes = [];
+    (Array.isArray(septaData) ? septaData : []).forEach((route) =>{
+        (route.route_info || []).forEach((info) => {
+            allRoutes.push({
+                id: allRoutes.length,
+                route_direction: info.route_direction,
+                reason: (info.reason || "").trim(),
+                start_location: (info.start_location || "").trim(),
+                end_location: (info.end_location || "").trim(),
+                start_date_time: info.start_date_time,
+                end_date_time: info.end_date_time,
+                current_message: (info.current_message || "").trim(),
+            });
+        });
+    });
+    const onDate = allRoutes.filter((d) => {
+        const start = parseDate(d.start_date_time);
+        const end = parseDate(d.end_date_time);
+        return (!start || start < dayEnd) && (!end || end >= dayStart);
+    });
+
+    // const response = await fetch(SEPTA_URL);
+    // const detours = await response.json();
+    const streetName = (street || "").replace(/^\d+\s*/, "").trim().toLowerCase();
+    //d+ to remove the address nums and s* to remove the space after the num address
+    const nearStreet = onDate.filter((d) => streetName && `${d.start_location} ${d.current_message}`.toLowerCase().includes(streetName));
+    const others = onDate.filter((d) => !nearStreet.includes(d));
+    return {nearStreet, others};
 
 
 
@@ -63,9 +115,12 @@ module.exports = {
         const { name, date, street, location, url} = req.query;
 
         const [month, day, year] = (date || "").split("/").map(Number);
+            if (!month || !day || !year){
+                return res.status(400).send("Missing race name or date")
+            }
         const raceDay = new Date(year, month -1, day);
 
-        let detours = []
+        let detours = { nearStreet: [], others: []};
 
         try{
             detours = await getDetoursForRace(raceDay, street);

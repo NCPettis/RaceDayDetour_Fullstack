@@ -12,7 +12,7 @@
     <header>
         <nav class="navOne">
             <ul>
-                <li><a href="#">RACE DAY DETOUR</a></li>
+                <li><a href="/">RACE DAY DETOUR</a></li>
                 <li><a href="#">Find</a> </li>
                 <li><a href="#">Home</a></li>
                 <li class="button"><a href="login.html">Log In</a></li>
@@ -20,30 +20,41 @@
         </nav>
     </header>
     <main>
-        <a href="/">Back to search<a>
+        <a href="/">Back to search</a>
 
-        <h1><%=race.name %></h1>
-        <p>Date: <%= race.date %></p>
-        <p>Location: <%= race.location%></p>
-        <% if (race.url) { %>
-            <p><a href="<%= race.url %>"> Race Page</a></p>
-        <% } %>
+                <h1>
+                    <%=race.name %>
+                </h1>
+                <p>Date: <%= race.date %>
+                </p>
+                <p>Location: <%= race.location%>
+                </p>
+                <% if (race.url) { %>
+                    <p><a href="<%= race.url %>"> Race Page</a></p>
+                    <% } %>
 
-        <h2> SEPTA detours </h2>
-        <% if (detours.length === 0) { %>
-            <p> No matching detours for this date</p>
-        <% } else { %>
+                        <h2> SEPTA detours </h2>
+                        <% const total=detours.nearStreet.length + detours.others.length; %>
+                            <% if (total===0) { %>
+                                <p> No matching detours for this date</p>
+                                <% } else { %>
+                                    <% [["Same street as Event", detours.nearStreet], ["Other detours ", detours.others]].forEach(([title, list]) => { %>
+                <% if (list.length) { %>
+                <h2> <%= title %></h2>
             <ul>
-                    <% detours.forEach((d) => { %>
+                    <% list.forEach((d) => { %>
                     <li>
-                        <%= d.route_id %> : <%= d.reason %>
-                        at <%= d.start_location %>
+                        Route (<%= d.route_direction %>): <%= d.reason %> at <%= d.start_location %> Until <%= d.end_date_time %>
                     </li>
                 <% }) %>
             </ul>
         <% } %>
+    <% }) %>
+    <% } %>
 
-        <a class="button" href=""> Add to Calendar</a>
+        <a class=" button" href=""> Add to Calendar
+            </a>
     </main>
 </body>
+
 </html>
