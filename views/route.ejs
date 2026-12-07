@@ -1,60 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
+<%- include('partials/header') -%>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/raceDay.css">
-    <title>Race Day Detour</title>
-</head>
-
-<body>
-    <header>
-        <nav class="navOne">
-            <ul>
-                <li><a href="/">RACE DAY DETOUR</a></li>
-                <li><a href="#">Find</a> </li>
-                <li><a href="#">Home</a></li>
-                <li class="button"><a href="login.html">Log In</a></li>
-            </ul>
-        </nav>
-    </header>
     <main>
         <a href="/">Back to search</a>
 
-                <h1>
-                    <%=race.name %>
-                </h1>
-                <p>Date: <%= race.date %>
-                </p>
-                <p>Location: <%= race.location%>
-                </p>
-                <% if (race.url) { %>
-                    <p><a href="<%= race.url %>"> Race Page</a></p>
-                    <% } %>
+        <h1> <%=race.name %></h1>
+        <p>Date: <%= race.date %></p>
+        <p>Location: <%= race.location%> </p>
+        <% if (race.url) { %>
+            <p><a href="<%= race.url %>"> Race Page</a></p>
+            <% } %>
 
-                        <h2> SEPTA detours </h2>
-                        <% const total=detours.nearStreet.length + detours.others.length; %>
-                            <% if (total===0) { %>
-                                <p> No matching detours for this date</p>
-                                <% } else { %>
-                                    <% [["Same street as Event", detours.nearStreet], ["Other detours ", detours.others]].forEach(([title, list]) => { %>
-                <% if (list.length) { %>
-                <h2> <%= title %></h2>
-            <ul>
-                    <% list.forEach((d) => { %>
-                    <li>
-                        Route (<%= d.route_direction %>): <%= d.reason %> at <%= d.start_location %> Until <%= d.end_date_time %>
-                    </li>
-                <% }) %>
-            </ul>
-        <% } %>
-    <% }) %>
-    <% } %>
+                <h2> SEPTA detours </h2>
+                <% const total=detours.nearStreet.length + detours.others.length; %>
+               
 
-        <a class=" button" href=""> Add to Calendar
-            </a>
-    </main>
-</body>
+                    <form action="/ical" method="GET">
+                        <input type="hidden" name="name" value="<%= race.name %>">
+                        <input type="hidden" name="date" value="<%= race.date %>">
+                        <input type="hidden" name="location" value="<%= race.location %>">
+                        <input type="hidden" name="street" value="<%= race.street %>">
+                        <% if (total===0) { %>
+                            <p> No matching detours for this date</p>
+                            <% } %>
+                                <% [["Same street as event", detours.nearStreet],["Other detours active that day",detours.others]].forEach(([title, list])=> { %>
+                                    <% if (list.length) { %>
+                                        <h3><%= title %></h3>
+                                         <table>
+                                                <tr>
+                                                 <th scope="col">Checkkbox</th>
+                                                 <th scope="col">Route ID</th>
+                                                 <th scope="col"> Reason and Start Locaton</th>
+                                                 </tr>
+                                        <% list.forEach((d)=> { %>
+                                          
 
-</html>
+                                            <tr>
+                                                <td>
+                                            <label>
+                                                <input type="checkbox" name="ids" value="<%= d.id %>">
+                                                
+                                            </label>
+                                        </td>
+                                        <td>
+                                            Route <%= d.route_id %> : 
+                                        </td>
+                                        <td>
+                                            <%= d.reason %> at <%= d.start_location %>
+                                        </td>
+                                    </tr>
+                                            <% }) %>
+                                                <% } %>
+                                                    <% }) %>
+                                                        <button type="submit"> Add selected to Calendar</button>
+                    </form>
+                    <div id="map" role="region" data-map= "<%= JSON.stringify({ race: detours.raceSpot, near: detours.nearStreet, others: detours.others}) %>"></div>
+<%- include('partials/footer') -%>

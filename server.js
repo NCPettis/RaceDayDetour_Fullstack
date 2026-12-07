@@ -1,10 +1,10 @@
 const express = require("express");
 const app = express();
-// const mongoose = require("mongoose");
-// const passport = require("passport");
+const mongoose = require("mongoose");
+const passport = require("passport");
 const session = require("express-session");
-// const MongoStore = require("connect-mongo")(session);
-// const methodOverride = require("method-override");
+const MongoStore = require("connect-mongo")(session);
+const methodOverride = require("method-override");
 const flash = require("express-flash");
 // const logger = require("morgan");
 // const connectDB = require("./config/database");
@@ -56,7 +56,7 @@ app.use(flash());
 //Setup Routes For Which The Server Is Listening
 // app.use("/", mainRoutes);
 // app.use("/post", postRoutes);
-require("./routes/routes")(app);
+app.use("/",require("./routes/routes"));
 
 app.get("/", (req, res) => {
 

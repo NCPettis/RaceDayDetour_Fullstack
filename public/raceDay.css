@@ -33,7 +33,9 @@ h1{
     padding: 10px 15px;
 
 }
-
+#map{
+    height: 400px;
+}
 .sectionOne{
     background: rgb(255, 182, 0);
     display: flex;
