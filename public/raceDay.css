@@ -2,13 +2,10 @@
 }
 body{
     font-family: sans-serif;
+    padding-top: 2em;
+
 }
-a{ 
-    text-decoration: none;
- }
-  ul{
-    list-style: none;
- }
+
 
 h1{
     font-size: 36px;
@@ -18,12 +15,15 @@ h1{
     display: flex; 
     flex-flow: row wrap;
     justify-content: space-evenly;
+    align-items: center;
+   list-style-type: none;
 }
 .navOne ul li a{
     gap: 20px;
     color: black; 
+    text-decoration: none;
 }
-.button a{
+/* .button a{
     background: rgb(255, 182, 0);
     border-color: white;
     width: 100px;
@@ -32,74 +32,109 @@ h1{
     border-radius: 6px;
     padding: 10px 15px;
 
+} */
+.headerText{
+    padding-left: 5em;
+}
+.webApp{
+    padding-left: 5em;
+    padding-right: 5em;
+}
+
+.raceInfo{
+    display: flex;
+    flex-direction: row;
+    border: 5px solid red;
+}
+.racePickedText{
+    width: 40%;
+}
+.racePickedText p{
+    font-size: 1em;
+}
+.mapBox{
+    width: 60%;
 }
 #map{
     height: 400px;
 }
-.sectionOne{
+input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+}
+section.sectionOne{
     background: rgb(255, 182, 0);
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
+    /* justify-content: space-around; */
+    padding: 0rem;
 }
-.sectionOne div{
+/* .sectionOne div{
     width: 600px;
-}
-.submitButton{
-    color: white;
+} */
+.btn{
+    /* color: white; */
     background: rgb(255, 182, 0);
-    border-radius: 10%;
+    /* border-radius: 10%;
     width: 80px;
-    height: 20px;
-}
-aside{
-    display:flex;
-    flex-wrap: wrap;
+    height: 20px; */
 }
 
-main{
-    padding: 40px;
-}
-main p{
-    text-align: center;
-}
-.thesis{
-    font-size: 24px;
-}
-.mission{
+.hero {
+    min-height: 420px;
+    padding: 3rem 5em 6rem;           /* extra bottom padding leaves room for the bar */
     display: flex;
-    flex-wrap: wrap;
-    justify-self: center;
-    justify-content:space-between;
-    width: 60%;
-    /* padding: 40px; */
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("/images/hero.jpg") center / cover no-repeat;
+}
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 0 0 0.5rem;
+}
+.heroTag {
+    font-size: 1.25rem;
+    max-width: 36ch;
 }
 
-.mission div p{
-    text-align: left;
+.aboutBar {
+    position: relative;               /* so it paints above the hero */
+    margin: -3rem 5em 2rem;           /* the negative top margin pulls it up over the photo */
+    padding: 1.25rem 1.5rem;
+    background: rgb(255, 182, 0);
+    color: #000;
 }
-.mission div p span{
-    font-weight: bold;
+.aboutBar p { margin: 0 0 0.5rem; }
+.aboutBar p:last-child { margin-bottom: 0; }
+
+
+.table-responsive{
+    max-height: 300px;
+    overflow-y: auto;
 }
-.tidbit{
-    font-style: italic;
-    color: gray;
+.grn{
+    background: rgb(162, 228, 54);
 }
+
+
+
+
 .sectionTwo{
     background: rgb(245, 244, 241);
-    display: flex;
+    /* display: flex;
     flex-flow: column wrap;
-    height: 800px;
+    height: 800px; */
 }
-.sectionTwo section{
+/* .sectionTwo section{
     display: flex;
     flex-flow: column wrap;
     width: 45%;
-}
-.sectionTwo figure img{
-    width: 400px;
-    height: 300px;
-}
+} */
+
 
 .cards { 
     display: grid; 
@@ -119,29 +154,12 @@ footer{
 footer div{
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
+    /* justify-content: space-between; */
+    /* align-items: center; */
     /* color: white; */
 
 }
-.socialNav li {
-    display: inline-flex;
-    flex-flow: row wrap;
-}
-.socialNav li a{
-    color: white;
-}
-.navTwo ul{
-    display: inline-flex;
-    flex-flow: column wrap;
-    align-items: start;
-}
-.navTwo ul li a{
-    color: white;
-}
-.navTwo ul li:first-child{
-    font-weight: bold;
-}
+
 /* Laptop 1020px */
 @media (max-width: 1020px){
     aside{

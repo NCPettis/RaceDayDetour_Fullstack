@@ -1,8 +1,9 @@
 <%- include('partials/header') -%>
 
-    <main>
-        <a href="/">Back to search</a>
-
+<main class="webApp">    
+<section class="raceInfo">
+       
+        <section class="racePickedText">
         <h1> <%=race.name %></h1>
         <p>Date: <%= race.date %></p>
         <p>Location: <%= race.location%> </p>
@@ -10,10 +11,15 @@
             <p><a href="<%= race.url %>"> Race Page</a></p>
             <% } %>
             <p id= "userRoute">Click the map to trace your route for race day, one point at a time.</p>
-            <button type="button" id="undoPoint">Undo last point</button>
-            <button type="button" id="clearRoute">Clear route</button>
+        </section>
+        <section class="mapBox">
+            <button type="button" class="btn btn-primary btn-sm" id="undoPoint">Undo last point</button>
+            <button type="button" class="btn btn-primary btn-sm" id="clearRoute">Clear route</button>
 
                  <div id="map" role="region" data-map= "<%= JSON.stringify({ race: detours.raceSpot, near: detours.nearStreet, others: detours.others}) %>"></div>
+        </section>
+    </section>
+    <section class="detourTables">
                 <h2> SEPTA detours </h2>
                 <% const total=detours.nearStreet.length + detours.others.length; %>
                
@@ -33,19 +39,22 @@
                                 <% [["Same street as event", detours.nearStreet],["Other detours active that day",detours.others]].forEach(([title, list])=> { %>
                                     <% if (list.length) { %>
                                         <h3><%= title %></h3>
-                                         <table>
-                                                <tr>
-                                                 <th scope="col">Checkkbox</th>
+                                        <div clss="table-responsive">
+                                         <table class="table table-hover">
+                                            <thead class="sticky-top bg-body">
+                                                <tr class="table-warning">
+                                                 <th scope="col">Selected Routes</th>
                                                  <th scope="col">Route ID</th>
-                                                 <th scope="col"> Reason and Start Locaton</th>
+                                                 <th scope="col">Reason and Start Location</th>
                                                  </tr>
+                                            </thead>
                                         <% list.forEach((d)=> { %>
                                           
 
-                                            <tr>
+                                            <tr class="table-active">
                                                 <td>
                                             <label>
-                                                <input type="checkbox" name="ids" value="<%= d.id %>">
+                                                <input type="checkbox" class="form-check-input" name="ids" value="<%= d.id %>">
                                                 
                                             </label>
                                         </td>
@@ -59,8 +68,12 @@
                                             <% }) %>
                                                 <% } %>
                                                     <% }) %>
-                                                        <button type="submit"> Add selected to Calendar</button>
-                                                        <button type="submit" formaction="/saved" formmethod="POST"> Save to my profile </button>
+                                         </table>
+                                </div>
+                                                        <button type="submit" class="btn btn-primary grn"> Add selected to Calendar</button>
+                                                        <button type="submit" class="btn btn-outline-primary grn" formaction="/saved" formmethod="POST"> Save to my profile </button>
                     </form>
+    </section>
+</main>
                    
 <%- include('partials/footer') -%>

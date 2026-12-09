@@ -1,29 +1,38 @@
 <%- include('partials/header') -%>
 
-    <section class="sectionOne">
-        <section>
+<section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Welcome to Race Day Detour</h1>
+    <p class="heroTag">Know about street closures and SEPTA detours before race day.</p>
+</section>
+
+<section class="aboutBar" aria-label="About Race Day Detour">
+    <p>Your guide to events in your city that cause street closures and transit detours! Search an event, by zipcode, and add the heads up to your calendar!</p>
+    <p>Currently only serving the Philadelphia Area</p>
+</section>
+
+    <!-- <section class="sectionOne">
+        <section class="headerText">
             <h1> Welcome to Race Day Detour</h1>
             <p> Your guide to events in your city that cause street closures and transit detours! Search an event, by
                 zipcode, and add the heads up to your calandar!</p>
             <p> Currently only serving the Philadelphia Area</p>
         </section>
 
-    </section>
-    <main>
-        <div>
+    </section> -->
+    <main class="webApp">
+        <div class="input-group mb-3">
             <form action="/findrace" method="GET" class="search">
-                <label for="search">Input zipcode</label>
-                <input type="text" name="search" id="search" required />
-                <input class="submitButton" type="submit" value="Submit" />
+                <label for="search">Input Zipcode</label>
+                <input type="text" class="form-control" name="search" placeholder="example: 19131" id="search" required />
+                <input class="btn btn-primary" type="submit" value="Submit" />
             </form>
         </div>
-    </main>
 
     <section class="sectionTwo">
         <h2> Search Results</h2>
         <section>
          <div id="table-wrap">
-            <table>
+            <table class="table table-hover">
                 <tr>
                     <th scope="col">Name</th>
                     <th scope="col">Date</th>
@@ -55,5 +64,6 @@
         </section>
 
     </section>
+    </main>
 
 <%- include('partials/footer') -%>

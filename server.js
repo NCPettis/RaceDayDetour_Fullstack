@@ -8,6 +8,10 @@ const methodOverride = require("method-override");
 const flash = require("express-flash");
 const logger = require("morgan");
 const connectDB = require("./config/database");
+
+const path = require("path");
+app.use(express.static(path.join(__dirname, "public")));
+
 // const mainRoutes = require("./routes/main");
 // const postRoutes = require("./routes/posts");
 
