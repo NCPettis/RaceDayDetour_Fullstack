@@ -9,7 +9,11 @@
         <% if (race.url) { %>
             <p><a href="<%= race.url %>"> Race Page</a></p>
             <% } %>
+            <p id= "userRoute">Click the map to trace your route for race day, one point at a time.</p>
+            <button type="button" id="undoPoint">Undo last point</button>
+            <button type="button" id="clearRoute">Clear route</button>
 
+                 <div id="map" role="region" data-map= "<%= JSON.stringify({ race: detours.raceSpot, near: detours.nearStreet, others: detours.others}) %>"></div>
                 <h2> SEPTA detours </h2>
                 <% const total=detours.nearStreet.length + detours.others.length; %>
                
@@ -19,6 +23,10 @@
                         <input type="hidden" name="date" value="<%= race.date %>">
                         <input type="hidden" name="location" value="<%= race.location %>">
                         <input type="hidden" name="street" value="<%= race.street %>">
+
+                        <input type="hidden" name="url" value="<%= race.url %>">
+                        <input type="hidden" name="routePoints" id="routePoints">
+
                         <% if (total===0) { %>
                             <p> No matching detours for this date</p>
                             <% } %>
@@ -52,6 +60,7 @@
                                                 <% } %>
                                                     <% }) %>
                                                         <button type="submit"> Add selected to Calendar</button>
+                                                        <button type="submit" formaction="/saved" formmethod="POST"> Save to my profile </button>
                     </form>
-                    <div id="map" role="region" data-map= "<%= JSON.stringify({ race: detours.raceSpot, near: detours.nearStreet, others: detours.others}) %>"></div>
+                   
 <%- include('partials/footer') -%>

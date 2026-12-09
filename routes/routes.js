@@ -11,17 +11,18 @@ const { ensureAuth, ensureGuest } = require("../middleware/auth");
 
 //Main Routes - simplified for now
 router.get("/", mainController.getHome);
-// router.get("/profile", ensureAuth, postsController.getProfile);
-// router.get("/feed", ensureAuth, postsController.getFeed);
+router.get("/profile", ensureAuth, mainController.getProfile);
+router.post("/saved", ensureAuth, mainController.saveRoute);
+router.post("/saved/:id/delete", ensureAuth, mainController.deleteSaved);
 router.get("/login", authController.getLogin);
 router.post("/login", authController.postLogin);
 router.get("/logout", authController.logout);
 router.get("/signup", authController.getSignup);
 router.post("/signup", authController.postSignup);
 
- router.get("/findrace", mainController.findRaces);
-    router.get("/route", mainController.getRoute);
-    router.get("/ical", mainController.downloadIcs);
+router.get("/findrace", mainController.findRaces);
+router.get("/route", mainController.getRoute);
+router.get("/ical", mainController.downloadIcs);
 
 module.exports = router;
 

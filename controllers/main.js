@@ -12,6 +12,8 @@
 
 */
 
+
+const SavedRoute = require("../models/SavedRoute")
 const demoDetours = require("../septa-detours-11-25-26.json");
 const useDemo = false;
 
@@ -186,10 +188,32 @@ function distanceMiles(a, b) {
     return 2 * R * Math.asin(Math.sqrt(h));
 }
 
+const cleanPoints = (raw) =>{
+    try{
+        const pts = JSON.parse(raw || "[]");
+        if (!Array.isArray(pts) || pts.length > 200) return [];
+        return pts
+            .map((p) => ({ lat: Number(p.lat), lng: Number(p.lng)}))
+            .filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lng));
+    }catch {
+        return [];
+    }
+};
+
 module.exports = {
     getHome: (req, res) => {
         res.render("index", { races: [] });
     },
+
+    getProfile: async (req, res) => {
+    try {
+      const routes = await SavedRoute.find({ user: req.user.id }).sort({ createdAt: -1}).lean();
+      res.render("profile.ejs", {user: req.user.id , routes});
+    } catch (err) {
+      console.log(err);
+      res.status(500).send("Not found")
+    }
+  },
 
 
     findRaces: async (req, res) => {
@@ -305,7 +329,70 @@ module.exports = {
         }
 
 
+    },
+
+    saveRoute: async (req, res) => {
+        const {name, date, street, location, url } = req.body;
+        const [month, day, year] = (date || "").split("/").map(Number);
+
+        if(!name || !month || !day || !year) {
+            return res.status(400).send("Missing race name or date");
+        }
+        const raceDay = new Date(year, month -1, day);
+        const picked = [].concat(req.body.ids || []).map(Number);
+
+        try{
+            const {nearStreet, others} = await getDetoursForRace(raceDay, street, location);
+            const chosen = [...nearStreet, ...others].filter((d) => picked.includes(d.id));
+
+            const saved = await SavedRoute.create({
+                user: req.user.id, 
+                raceName: name,
+                raceDate: new Date(Date.UTC(year, month -1, day)),
+                location, 
+                raceUrl: /^https?:\/\//.test(url) ? url : "",
+                routePoints: cleanPoints(req.body.routePoints),
+                detours: chosen.map((d) => ({
+                    route_id: d.route_id, 
+                    route_direction: d.route_direction,
+                    reason: d.reason,
+                    start_location: d.start_location,
+                    lat: d.lat,
+                    lng: d.lng,
+                    start_date_time: d.start_date_time,
+                    end_date_time: d.end_date_time,
+                })),
+            });
+            res.redirect("/profile");
+        }catch (err){
+            console.error(err);
+            res.status(500).send("Couldn't save your route");
+        }
+    },
+
+    deleteSaved: async (req, res) => {
+        try{
+            const result = await SavedRoute.deleteOne({ _id: req.params.id, user: req.user.id });
+            if (result.deletedCount === 0) return res.status(404).send("Not found");
+
+            req.flash('Route deleted')
+                res.redirect("/profile");
+            
+        }catch (err){
+            console.error(err);
+            res.status(500).send("Couldn't delete")
+        }
     }
+
+    // getSaved: async (req, res) => {
+    //     try{
+    //         const saved = await SavedRoute.findOne({ _id: req.params.id, user: req.user.id}).lean();
+    //         if (!saved) return res.status(404).send('Not found');
+    //         res.render("saved", {saved});
+    //     }catch (err){
+    //         res.status(404).send("Not found")
+    //     }
+    // }
 
 
 };
