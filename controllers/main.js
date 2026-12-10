@@ -208,7 +208,8 @@ module.exports = {
     getProfile: async (req, res) => {
     try {
       const routes = await SavedRoute.find({ user: req.user.id }).sort({ createdAt: -1}).lean();
-      res.render("profile.ejs", {user: req.user.id , routes});
+      console.log(req.user && req.user.constructor.name, Object.keys(req.user.toObject ? req.user.toObject() : req.user));
+      res.render("profile.ejs", {user: req.user , routes});
     } catch (err) {
       console.log(err);
       res.status(500).send("Not found")

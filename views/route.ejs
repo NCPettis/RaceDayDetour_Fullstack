@@ -5,16 +5,16 @@
        
         <section class="racePickedText">
         <h1> <%=race.name %></h1>
-        <p>Date: <%= race.date %></p>
-        <p>Location: <%= race.location%> </p>
+        <p><strong>Date:</strong> <%= race.date %></p>
+        <p><strong>Location:</strong> <%= race.location%> </p>
         <% if (race.url) { %>
             <p><a href="<%= race.url %>"> Race Page</a></p>
             <% } %>
             <p id= "userRoute">Click the map to trace your route for race day, one point at a time.</p>
         </section>
         <section class="mapBox">
-            <button type="button" class="btn btn-primary btn-sm" id="undoPoint">Undo last point</button>
-            <button type="button" class="btn btn-primary btn-sm" id="clearRoute">Clear route</button>
+            <button type="button" class="btn btn-primary btn-sm" id="undoPoint">Undo Last Point</button>
+            <button type="button" class="btn btn-primary btn-sm" id="clearRoute">Clear Route</button>
 
                  <div id="map" role="region" data-map= "<%= JSON.stringify({ race: detours.raceSpot, near: detours.nearStreet, others: detours.others}) %>"></div>
         </section>
@@ -22,7 +22,8 @@
     <section class="detourTables">
                 <h2> SEPTA detours </h2>
                 <% const total=detours.nearStreet.length + detours.others.length; %>
-               
+                <button type="submit" class="btn btn-primary grn"> Add selected to Calendar</button>
+                                                        <button type="submit" class="btn btn-outline-primary grn" formaction="/saved" formmethod="POST"> Save to my profile </button>
 
                     <form action="/ical" method="GET">
                         <input type="hidden" name="name" value="<%= race.name %>">
@@ -38,12 +39,12 @@
                             <% } %>
                                 <% [["Same street as event", detours.nearStreet],["Other detours active that day",detours.others]].forEach(([title, list])=> { %>
                                     <% if (list.length) { %>
-                                        <h3><%= title %></h3>
+                                        <caption><%= title %></caption>
                                         <div clss="table-responsive">
                                          <table class="table table-hover">
                                             <thead class="sticky-top bg-body">
                                                 <tr class="table-warning">
-                                                 <th scope="col">Selected Routes</th>
+                                                 <th scope="col">Select</th>
                                                  <th scope="col">Route ID</th>
                                                  <th scope="col">Reason and Start Location</th>
                                                  </tr>
@@ -70,8 +71,7 @@
                                                     <% }) %>
                                          </table>
                                 </div>
-                                                        <button type="submit" class="btn btn-primary grn"> Add selected to Calendar</button>
-                                                        <button type="submit" class="btn btn-outline-primary grn" formaction="/saved" formmethod="POST"> Save to my profile </button>
+                                                       
                     </form>
     </section>
 </main>

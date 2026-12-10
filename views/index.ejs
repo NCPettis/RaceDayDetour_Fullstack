@@ -33,14 +33,14 @@
         <section>
          <div id="table-wrap">
             <table class="table table-hover">
-                <tr>
+                <tr class="table-warning">
                     <th scope="col">Name</th>
                     <th scope="col">Date</th>
                     <th scope="col">Address</th>
                 </tr>
 
                 <% if (races.length === 0) { %>
-                    <tr><td colspan="3"> Search zip code to see upcoming races.</td></tr>
+                    <tr class="table-active"><td colspan="3"> Search zip code to see upcoming races.</td></tr>
                 <% } else { %>
                     <% races.forEach(({race}) => { 
                         const query = new URLSearchParams({
@@ -51,7 +51,7 @@
                             url: race.url,
                         }).toString();
                     %>
-                        <tr>
+                        <tr class="table-active">
                             <td><a href = "<%= race.external_race_url %>" target="_blank"><%= race.name %></a></td>
                             <td><%= race.next_date %></td>
                             <td><%= race.address.street %>, <%= race.address.city %>, <%= race.address.state %> <%= race.address.zipcode %></td>

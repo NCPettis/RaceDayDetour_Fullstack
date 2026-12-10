@@ -17,11 +17,13 @@
                   const d = new Date(r.raceDate);
                   const raceDate = `${d.getUTCMonth() + 1}/${d.getUTCDate()}/${d.getUTCFullYear()}`;
                 %>
-                  <article class = "card">
-                    <h3><%= r.raceName %></h3>
-                    <p><%= raceDate %></p>
-                    <p><%= r.location %></p>
-                    <p><%= r.detours.length %> detour(s) saved</p>
+
+                  <article class = "card border-primary mb-3">
+                    <h3 class="card-header"><%= r.raceName %></h3>
+                    <div class="card-body">
+                    <p class="card-text"><%= raceDate %></p>
+                    <p class="card-text"><%= r.location %></p>
+                    <p class="card-text"><%= r.detours.length %> detour(s) saved</p>
 
                     <% if(r.detours.length > 0) { %>
                     <details>
@@ -37,11 +39,12 @@
                     </details>
                   <% } %>
                       <form action="/saved/<%= r._id %>/delete" method="POST" onsubmit="return confirm('Delete this saved route')">
-                        <button type="submit" >Delete</button>
+                        <button class="btn btn-outline-danger" type="submit" >Delete</button>
                       </form>
                   <% if (r.raceUrl) { %>
                   <a href="<%= r.raceUrl %>"> Race page</a>
                 <% } %>
+                    </div>
                   </article>
                   <% }) %>
               </section>
